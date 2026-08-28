@@ -1,0 +1,2 @@
+2026-08-28T10:43:44.984+07:00  INFO 17664 --- [rikkei-internal-ai-assistant] [io-8080-exec-10] c.r.th.controller.DocumentController     : [DocumentController] GET /api/documents
+2026-08-28T10:43:45.138+07:00 DEBUG 17664 --- [rikkei-internal-ai-assistant] [io-8080-exec-10] com.rikkei.th.service.DocumentService    : [DocumentService] Fetching all active documents
